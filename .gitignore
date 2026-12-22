@@ -1,0 +1,30 @@
+cat > .gitignore <<'EOF'
+# Environment variables
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector database
+chroma_db/
+
+# Documents
+data/documents/*
+!data/documents/.gitkeep
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+EOFgit_report.sh
+git_report.sh
